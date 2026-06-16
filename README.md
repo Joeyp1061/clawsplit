@@ -74,17 +74,17 @@ cp -R skill/clawsplit ~/.openclaw/workspace/skills/clawsplit
 Then tell your assistant:
 
 ```text
-Use the ClawSplit skill for this trip. Participants are Reza, Sahira, Ohid, and Farah. Default split is equal unless I say otherwise.
+Use the ClawSplit skill for this trip. Participants are Alex, Priya, Marco, and Jamie. Default split is equal unless I say otherwise.
 ```
 
 In the WhatsApp group, use messages like:
 
 ```text
-Log this dinner receipt. Reza paid. Food split 4 ways, cocktails only Reza and Ohid, tax and tip proportional.
+Log this dinner receipt. Alex paid. Food split 4 ways, cocktails only Alex and Marco, tax and tip proportional.
 ```
 
 ```text
-Uber was $38.40, Sahira paid, split Reza/Sahira/Farah only.
+Uber was $38.40, Priya paid, split Alex/Priya/Jamie only.
 ```
 
 ```text
@@ -100,9 +100,9 @@ Final settlement.
 | Split type | Use when | Example |
 | --- | --- | --- |
 | Equal | Everyone shares the cost | Dinner, $120, split 4 ways |
-| Exclusions | Some people are excluded | Drinks, no Farah |
-| Fixed amount | Someone owes a known amount | Sahira owes $18, rest split 3 ways |
-| Itemized | Receipt lines map to people | Reza had burger, Ohid had tacos |
+| Exclusions | Some people are excluded | Drinks, no Jamie |
+| Fixed amount | Someone owes a known amount | Priya owes $18, rest split 3 ways |
+| Itemized | Receipt lines map to people | Alex had burger, Marco had tacos |
 | Proportional | Tax/tip should follow item totals | Restaurant receipt with tax and tip |
 | Mixed | Different categories use different rules | Food 4-way, cocktails 2-way |
 
@@ -112,20 +112,20 @@ The ledger stores expenses as structured JSON so the math can be verified:
 
 ```json
 {
-  "participants": ["Reza", "Sahira", "Ohid", "Farah"],
+  "participants": ["Alex", "Priya", "Marco", "Jamie"],
   "expenses": [
     {
       "date": "2026-06-22",
       "merchant": "Stadium Tacos",
-      "payer": "Reza",
+      "payer": "Alex",
       "total": "86.40",
       "shares": {
-        "Reza": "31.20",
-        "Sahira": "18.40",
-        "Ohid": "18.40",
-        "Farah": "18.40"
+        "Alex": "31.20",
+        "Priya": "18.40",
+        "Marco": "18.40",
+        "Jamie": "18.40"
       },
-      "notes": "Reza covered extra drink"
+      "notes": "Alex covered extra drink"
     }
   ]
 }
@@ -164,10 +164,10 @@ ClawSplit update — Dallas Trip
 Tracked: 14 expenses, $1,842.55 total
 
 Running balances:
-Reza: +$312.10
-Sahira: -$84.70
-Ohid: -$102.25
-Farah: -$125.15
+Alex: +$312.10
+Priya: -$84.70
+Marco: -$102.25
+Jamie: -$125.15
 
 Everyone nets to $0.00. Clean.
 ```
@@ -178,9 +178,9 @@ Everyone nets to $0.00. Clean.
 Final settlement — Dallas Trip
 
 To close this out:
-- Farah pays Reza $125.15
-- Ohid pays Reza $102.25
-- Sahira pays Reza $84.70
+- Jamie pays Alex $125.15
+- Marco pays Alex $102.25
+- Priya pays Alex $84.70
 
 Three transfers. Done.
 ```

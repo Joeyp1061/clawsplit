@@ -77,7 +77,7 @@ Default behavior:
 For a message like:
 
 ```text
-Uber was $38.40, Sahira paid, split Reza/Sahira/Farah only.
+Uber was $38.40, Priya paid, split Alex/Priya/Jamie only.
 ```
 
 Create:
@@ -85,14 +85,14 @@ Create:
 ```json
 {
   "merchant": "Uber",
-  "payer": "Sahira",
+  "payer": "Priya",
   "total": "38.40",
   "shares": {
-    "Reza": "12.80",
-    "Sahira": "12.80",
-    "Farah": "12.80"
+    "Alex": "12.80",
+    "Priya": "12.80",
+    "Jamie": "12.80"
   },
-  "notes": "Ohid excluded."
+  "notes": "Marco excluded."
 }
 ```
 
@@ -101,7 +101,7 @@ Create:
 Keep it short:
 
 ```text
-Logged: Sahira paid $38.40 for Uber. Split Reza/Sahira/Farah at $12.80 each. Ohid excluded.
+Logged: Priya paid $38.40 for Uber. Split Alex/Priya/Jamie at $12.80 each. Marco excluded.
 ```
 
 For balance summaries:
@@ -110,10 +110,10 @@ For balance summaries:
 ClawSplit update — Dallas Trip
 Tracked: 14 expenses, $1,842.55 total
 
-Reza: +$312.10
-Sahira: -$84.70
-Ohid: -$102.25
-Farah: -$125.15
+Alex: +$312.10
+Priya: -$84.70
+Marco: -$102.25
+Jamie: -$125.15
 
 Nets to $0.00.
 ```
@@ -122,9 +122,9 @@ For settlement:
 
 ```text
 Final settlement:
-- Farah pays Reza $125.15
-- Ohid pays Reza $102.25
-- Sahira pays Reza $84.70
+- Jamie pays Alex $125.15
+- Marco pays Alex $102.25
+- Priya pays Alex $84.70
 ```
 
 ## Guardrails

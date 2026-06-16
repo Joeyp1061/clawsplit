@@ -30,31 +30,31 @@ def load_ledger(path: Path) -> Ledger:
 
 
 def run_demo() -> None:
-    participants = ["Reza", "Sahira", "Ohid", "Farah"]
+    participants = ["Alex", "Priya", "Marco", "Jamie"]
     ledger = Ledger(participants=participants)
     ledger.add(
         Expense(
             date="2026-06-22",
             merchant="Stadium Tacos",
-            payer="Reza",
+            payer="Alex",
             total=Decimal("86.40"),
             shares={
-                "Reza": Decimal("31.20"),
-                "Sahira": Decimal("18.40"),
-                "Ohid": Decimal("18.40"),
-                "Farah": Decimal("18.40"),
+                "Alex": Decimal("31.20"),
+                "Priya": Decimal("18.40"),
+                "Marco": Decimal("18.40"),
+                "Jamie": Decimal("18.40"),
             },
-            notes="Food split four ways; Reza covered extra drink.",
+            notes="Food split four ways; Alex covered extra drink.",
         )
     )
     ledger.add(
         Expense(
             date="2026-06-22",
             merchant="Uber",
-            payer="Sahira",
+            payer="Priya",
             total=Decimal("38.40"),
-            shares=equal_split("38.40", ["Reza", "Sahira", "Farah"], "Sahira"),
-            notes="Ohid excluded.",
+            shares=equal_split("38.40", ["Alex", "Priya", "Jamie"], "Priya"),
+            notes="Marco excluded.",
         )
     )
     print_balances(ledger)

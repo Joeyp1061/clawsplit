@@ -1,30 +1,30 @@
 {
-  "participants": ["Reza", "Sahira", "Ohid", "Farah"],
+  "participants": ["Alex", "Priya", "Marco", "Jamie"],
   "expenses": [
     {
       "date": "2026-06-22",
       "merchant": "Stadium Tacos",
-      "payer": "Reza",
+      "payer": "Alex",
       "total": "86.40",
       "shares": {
-        "Reza": "31.20",
-        "Sahira": "18.40",
-        "Ohid": "18.40",
-        "Farah": "18.40"
+        "Alex": "31.20",
+        "Priya": "18.40",
+        "Marco": "18.40",
+        "Jamie": "18.40"
       },
-      "notes": "Food split four ways; Reza covered extra drink."
+      "notes": "Food split four ways; Alex covered extra drink."
     },
     {
       "date": "2026-06-22",
       "merchant": "Uber",
-      "payer": "Sahira",
+      "payer": "Priya",
       "total": "38.40",
       "shares": {
-        "Reza": "12.80",
-        "Sahira": "12.80",
-        "Farah": "12.80"
+        "Alex": "12.80",
+        "Priya": "12.80",
+        "Jamie": "12.80"
       },
-      "notes": "Ohid excluded."
+      "notes": "Marco excluded."
     }
   ]
 }

@@ -23,8 +23,8 @@ So I made ClawSplit.
 
 It is a free, open-source expense splitter for WhatsApp trips. Give the skill to your Claw, add it to the group, and just talk to it:
 
-- "Log this receipt. Reza paid. Food split four ways, cocktails only Reza and Ohid."
-- "Uber was $38.40, Sahira paid, split Reza/Sahira/Farah only."
+- "Log this receipt. Alex paid. Food split four ways, cocktails only Alex and Marco."
+- "Uber was $38.40, Priya paid, split Alex/Priya/Jamie only."
 - "Give us a balance update."
 - "Final settlement."
 
