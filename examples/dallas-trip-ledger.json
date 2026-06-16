@@ -1,0 +1,30 @@
+{
+  "participants": ["Reza", "Sahira", "Ohid", "Farah"],
+  "expenses": [
+    {
+      "date": "2026-06-22",
+      "merchant": "Stadium Tacos",
+      "payer": "Reza",
+      "total": "86.40",
+      "shares": {
+        "Reza": "31.20",
+        "Sahira": "18.40",
+        "Ohid": "18.40",
+        "Farah": "18.40"
+      },
+      "notes": "Food split four ways; Reza covered extra drink."
+    },
+    {
+      "date": "2026-06-22",
+      "merchant": "Uber",
+      "payer": "Sahira",
+      "total": "38.40",
+      "shares": {
+        "Reza": "12.80",
+        "Sahira": "12.80",
+        "Farah": "12.80"
+      },
+      "notes": "Ohid excluded."
+    }
+  ]
+}
